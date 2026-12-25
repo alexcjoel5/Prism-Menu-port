@@ -1,3 +1,5 @@
+v1.11.0
+ported to gd 2.2091
 # v1.10.9
     - Fixed prism button not showing in pause menu
 # v1.10.8
